@@ -42,5 +42,5 @@ No connection to the original database or backend is required.
 
 ## Usage
 
-Provided for portfolio viewing and demonstration.
-Existing project and third-party license terms remain applicable.
+This project is presented as part of my personal
+software engineering portfolio for demonstration purposes.

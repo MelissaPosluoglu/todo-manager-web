@@ -1,8 +1,7 @@
 ﻿# Todo Manager
 
 An interactive web demonstration of a full-stack task
-management application, originally developed in 2024
-and modernized in 2026.
+management application, originally developed in 2024.
 
 **[Explore the live application](https://melissaposluoglu.github.io/todo-manager-web/)**
 
